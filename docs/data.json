@@ -1,5 +1,119 @@
 [
   {
+    "vendor": "ASUS",
+    "model": "ROG STRIX Z890-I GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-i-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3402",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG MAXIMUS Z890 HERO BTF",
+    "url": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-hero-btf/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3401",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG MAXIMUS Z890 HERO",
+    "url": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z890-hero/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3401",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG STRIX Z890-A GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-a-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3401",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG STRIX Z890-E GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-e-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3401",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ProArt Z890-CREATOR WIFI",
+    "url": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-z890-creator-wifi/helpdesk_bios?model2Name=ProArt-Z890-CREATOR-WIFI",
+    "versions": [
+      {
+        "version": "3503",
+        "date": "2026-12-04"
+      },
+      {
+        "version": "3401",
+        "date": "2026-09-23"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
     "vendor": "MSI",
     "model": "MAG X870 TOMAHAWK WIFI",
     "url": "https://www.msi.com/Motherboard/MAG-X870-TOMAHAWK-WIFI/support#bios",
@@ -15,9 +129,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -35,9 +149,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -55,9 +169,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -75,9 +189,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -94,9 +208,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -113,9 +227,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -132,9 +246,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -151,9 +265,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -171,9 +285,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -191,9 +305,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -210,9 +324,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -230,9 +344,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -250,9 +364,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -270,9 +384,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -289,9 +403,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -309,9 +423,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -328,9 +442,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -347,9 +461,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -366,9 +480,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -385,9 +499,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -405,9 +519,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -424,9 +538,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -443,28 +557,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "Z890 EAGLE WIFI7",
-    "url": "https://www.gigabyte.com/Motherboard/Z890-EAGLE-WIFI7/support",
-    "versions": [
-      {
-        "version": "F22C",
-        "date": "2026-11-12"
-      },
-      {
-        "version": "F21",
-        "date": "2026-06-11"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -481,9 +576,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -500,9 +595,28 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "Z890 EAGLE WIFI7",
+    "url": "https://www.gigabyte.com/Motherboard/Z890-EAGLE-WIFI7/support",
+    "versions": [
+      {
+        "version": "F22C",
+        "date": "2026-11-11"
+      },
+      {
+        "version": "F21",
+        "date": "2026-06-10"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-04 14:51 CST",
+    "stale": false,
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -520,9 +634,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -540,9 +654,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -560,9 +674,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -580,9 +694,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -599,9 +713,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -618,9 +732,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -637,9 +751,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -656,9 +770,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -675,9 +789,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -694,9 +808,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -713,9 +827,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -732,9 +846,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -751,123 +865,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX Z890-I GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-i-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "3402",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3305",
-        "date": "2026-08-07"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG MAXIMUS Z890 HERO BTF",
-    "url": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-hero-btf/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "3401",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3202",
-        "date": "2026-05-08"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG MAXIMUS Z890 HERO",
-    "url": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z890-hero/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "3401",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3202",
-        "date": "2026-05-08"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX Z890-A GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-a-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "3401",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3202",
-        "date": "2026-05-08"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX Z890-E GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z890-e-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "3401",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3202",
-        "date": "2026-05-08"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ProArt Z890-CREATOR WIFI",
-    "url": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-z890-creator-wifi/helpdesk_bios?model2Name=ProArt-Z890-CREATOR-WIFI",
-    "versions": [
-      {
-        "version": "3401",
-        "date": "2026-09-23"
-      },
-      {
-        "version": "3202",
-        "date": "2026-05-08"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
-    "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -884,9 +884,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -903,9 +903,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -922,9 +922,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -941,9 +941,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -961,9 +961,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -981,9 +981,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "ASUS",
@@ -1000,9 +1000,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1020,9 +1020,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1040,9 +1040,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1060,9 +1060,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1080,9 +1080,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1100,9 +1100,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1120,9 +1120,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1140,9 +1140,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   },
   {
     "vendor": "MSI",
@@ -1160,8 +1160,8 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-03 09:09 CST",
+    "checked_at": "2026-12-04 14:51 CST",
     "stale": false,
-    "last_success_at": "2026-12-03 09:09 CST"
+    "last_success_at": "2026-12-04 14:51 CST"
   }
 ]

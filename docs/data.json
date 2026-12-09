@@ -15,7 +15,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -36,7 +36,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -57,7 +57,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -77,9 +77,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -96,9 +96,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -115,9 +115,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -134,9 +134,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -153,9 +153,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -172,9 +172,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -192,7 +192,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -213,7 +213,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -234,7 +234,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -255,7 +255,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -275,9 +275,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -294,9 +294,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -313,9 +313,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -332,9 +332,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -352,7 +352,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -373,7 +373,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -393,9 +393,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -413,7 +413,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -434,7 +434,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -455,7 +455,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -475,9 +475,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -495,7 +495,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -515,9 +515,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -534,9 +534,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -553,9 +553,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -572,9 +572,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -592,7 +592,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -612,9 +612,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -631,9 +631,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -650,9 +650,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -669,9 +669,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -688,9 +688,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -708,7 +708,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -729,7 +729,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -750,7 +750,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -771,7 +771,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -791,9 +791,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -810,9 +810,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -829,9 +829,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -848,28 +848,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "B850M EAGLE WIFI6E ICE",
-    "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-10/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F10E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F1",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
-    "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -886,9 +867,28 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "B850M EAGLE WIFI6E ICE",
+    "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-10/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F10E",
+        "date": "2026-10-18"
+      },
+      {
+        "version": "F1",
+        "date": "2026-10-18"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-09 05:50 CST",
+    "stale": false,
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -905,9 +905,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -924,9 +924,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -943,9 +943,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -962,9 +962,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -981,9 +981,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -1000,9 +1000,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "ASUS",
@@ -1019,9 +1019,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -1039,7 +1039,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1060,7 +1060,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1080,9 +1080,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": false,
-    "last_success_at": "2026-12-08 17:50 CST"
+    "last_success_at": "2026-12-09 05:50 CST"
   },
   {
     "vendor": "MSI",
@@ -1100,7 +1100,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1121,7 +1121,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1142,7 +1142,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1163,7 +1163,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."
@@ -1184,7 +1184,7 @@
       }
     ],
     "error": "parse:no-versions",
-    "checked_at": "2026-12-08 17:50 CST",
+    "checked_at": "2026-12-09 05:50 CST",
     "stale": true,
     "last_success_at": "2026-12-07 20:00 CST",
     "fallback_reason": "Scrape failed; showing last good result."

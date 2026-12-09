@@ -70,12 +70,26 @@ def _guess_url_from_model(model: str) -> Optional[str]:
 def _slugify_name(model: str) -> str:
     return re.sub(r"[^A-Za-z0-9_-]+", "-", (model or "msi-board")).strip("-_") or "msi-board"
 
+def _page_error(html_text: str) -> Optional[str]:
+    soup = BeautifulSoup(html_text or "", "html.parser")
+    headings = " ".join(node.get_text(" ", strip=True) for node in soup.select("title, h1")).lower()
+    text = soup.get_text(" ", strip=True).lower()
+    if "access denied" in headings or "403 forbidden" in headings:
+        return "http:403 MSI access denied"
+    if "404 not found" in text or "the page you requested no longer exists" in text:
+        return "http:404 MSI support page not found"
+    return None
+
 def _is_unusable_page(html_text: str) -> bool:
-    text = BeautifulSoup(html_text or "", "html.parser").get_text(" ", strip=True).lower()
-    return (
-        "404 not found" in text
-        or "the page you requested no longer exists" in text
-    )
+    return _page_error(html_text) is not None
+
+def _save_debug_html(name: str, html_text: str):
+    try:
+        folder = Path("cache/msi-debug")
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{_slugify_name(name)}.html").write_text(html_text, encoding="utf-8")
+    except Exception:
+        pass
 
 # ---------- fetch with Playwright (local-friendly) ----------
 def _headful_enabled() -> bool:
@@ -108,38 +122,33 @@ def _block_heavy_assets(ctx):
     ctx.route("**/*", route_handler)
 
 def _load_once(page, u: str):
-    if "#bios" not in u:
-        u = u + "#bios"
-    page.goto(u, wait_until="domcontentloaded")
+    response = page.goto(_ensure_bios_anchor(u), wait_until="domcontentloaded")
+    if response is not None and response.status >= 400:
+        raise RuntimeError(f"http:{response.status} MSI support page request failed")
+    error = _page_error(page.content())
+    if error:
+        raise RuntimeError(error)
 
     # Cookie banner
     try:
-        page.locator("#onetrust-accept-btn-handler").click(timeout=3000)
+        page.locator("#onetrust-accept-btn-handler").click(timeout=1500)
     except Exception:
         pass
 
     # Ensure BIOS tab is active
     try:
-        page.get_by_text("BIOS", exact=False).click(timeout=4000)
+        page.get_by_text("BIOS", exact=True).first.click(timeout=2500)
     except Exception:
         try:
-            page.locator("a[href*='#bios']").click(timeout=2500)
+            page.locator("a[href*='#bios']").first.click(timeout=1500)
         except Exception:
             pass
 
-    page.wait_for_timeout(700)
-    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-    page.wait_for_timeout(900)
-
-    # Wait for spec grid / BIOS text
-    try:
-        page.wait_for_selector("section.spec span:has-text('Title')", timeout=15000)
-    except Exception:
-        pass
-    try:
-        page.wait_for_selector("section.spec span:has-text('BIOS')", timeout=15000)
-    except Exception:
-        pass
+    # MSI replaced its span grid with accessible tables in December 2026.
+    page.wait_for_selector(
+        "table.specTable tbody td, section.spec span:has-text('BIOS'), .spec span:has-text('BIOS')",
+        timeout=20000,
+    )
 
 def _fetch_html_with_page(page, url: str) -> str:
     url_https = _force_https(url)
@@ -147,22 +156,27 @@ def _fetch_html_with_page(page, url: str) -> str:
         _ensure_bios_anchor(_with_host(url_https, host))
         for host in _host_candidates(url_https)
     ]
-    last_html = ""
+    errors = []
     for cand in candidates:
         try:
             _load_once(page, cand)
             html = page.content()
-            last_html = html
-            if _is_unusable_page(html):
-                continue
+            error = _page_error(html)
+            if error:
+                raise RuntimeError(error)
+            if not _parse_bios_rows(html):
+                raise RuntimeError("parse:no-versions")
             return html
-        except Exception:
+        except Exception as exc:
+            detail = str(exc).splitlines()[0] if str(exc) else type(exc).__name__
+            errors.append(f"{urlparse(cand).netloc}: {detail[:180]}")
             try:
-                last_html = page.content()
+                slug = urlparse(cand).path.rstrip("/").split("/")[-2]
+                _save_debug_html(f"{slug}--{urlparse(cand).netloc}", page.content())
             except Exception:
-                last_html = ""
+                pass
             continue
-    return last_html
+    raise RuntimeError("msi:fetch-failed; " + "; ".join(errors))
 
 def _fetch_html(url: str, timeout_ms: int = 50000) -> str:
     with sync_playwright() as p:
@@ -176,6 +190,33 @@ def _fetch_html(url: str, timeout_ms: int = 50000) -> str:
             browser.close()
 
 # ---------- parsing ----------
+def _parse_spec_tables(soup: BeautifulSoup) -> List[Dict[str, Optional[str]]]:
+    out: List[Dict[str, Optional[str]]] = []
+    seen = set()
+
+    def add(title, version, date):
+        version = _extract_base_version(version)
+        date = _norm_date(date)
+        if "bios" not in title.lower() or not version or not date:
+            return
+        key = (version, date)
+        if key not in seen:
+            seen.add(key)
+            out.append({"title": title, "version": version, "date": date})
+
+    for table in soup.select("table.specTable"):
+        fields = {}
+        for row in table.select("tbody > tr"):
+            cells = row.find_all(["th", "td"], recursive=False)
+            values = [cell.get_text(" ", strip=True) for cell in cells]
+            if len(cells) == 2 and cells[0].name == "th":
+                fields[" ".join(values[0].lower().split())] = values[1]
+            elif len(cells) >= 3 and all(cell.name == "td" for cell in cells):
+                add(values[0], values[1], values[2])
+        if fields:
+            add(fields.get("title", ""), fields.get("version"), fields.get("release date"))
+    return out
+
 def _parse_span_lookahead(soup: BeautifulSoup) -> List[Dict[str, Optional[str]]]:
     """
     Primary: within each section.spec, find a '...BIOS' title span and scan forward for
@@ -255,6 +296,9 @@ def _parse_grid_sections(soup: BeautifulSoup) -> List[Dict[str, Optional[str]]]:
 
 def _parse_bios_rows(html_text: str) -> List[Dict[str, Optional[str]]]:
     soup = BeautifulSoup(html_text or "", "html.parser")
+    rows = _parse_spec_tables(soup)
+    if rows:
+        return rows
     # Prefer robust span lookahead (better on busy pages)
     rows = _parse_span_lookahead(soup)
     if rows:
@@ -263,12 +307,7 @@ def _parse_bios_rows(html_text: str) -> List[Dict[str, Optional[str]]]:
     return _parse_grid_sections(soup)
 
 def _result_from_html(model_name: str, final_url: str, html_text: str) -> Dict[str, Any]:
-    # Always dump a debug snapshot locally for tuning
-    try:
-        Path("cache/msi-debug").mkdir(parents=True, exist_ok=True)
-        Path(f"cache/msi-debug/{_slugify_name(model_name)}.html").write_text(html_text, encoding="utf-8")
-    except Exception:
-        pass
+    _save_debug_html(model_name, html_text)
 
     rows = _parse_bios_rows(html_text)
     if not rows:
@@ -278,7 +317,7 @@ def _result_from_html(model_name: str, final_url: str, html_text: str) -> Dict[s
             "url": final_url,
             "ok": False,
             "versions": [],
-            "error": "parse:no-versions",
+            "error": _page_error(html_text) or "parse:no-versions",
         }
 
     # Newest first by date if present; otherwise keep order
@@ -315,7 +354,13 @@ def latest_two(model_name: str, override_url: Optional[str] = None) -> Dict:
         }
 
     final_url = _ensure_bios_anchor(_force_https(url0))
-    html_text = _fetch_html(final_url)
+    try:
+        html_text = _fetch_html(final_url)
+    except Exception as exc:
+        return {
+            "vendor": "MSI", "model": model_name, "url": final_url,
+            "ok": False, "versions": [], "error": str(exc)[:500],
+        }
     return _result_from_html(model_name, final_url, html_text)
 
 def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -351,7 +396,7 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                         "url": final_url,
                         "ok": False,
                         "versions": [],
-                        "error": str(e)[:200],
+                        "error": str(e)[:500],
                     })
         finally:
             ctx.close()

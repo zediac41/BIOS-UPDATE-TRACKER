@@ -68,6 +68,16 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+      - name: Upload MSI debug pages
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: msi-debug-pages
+          path: cache/msi-debug
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Commit & push /docs
         id: commit
         run: |

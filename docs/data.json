@@ -1,5 +1,138 @@
 [
   {
+    "vendor": "ASUS",
+    "model": "TUF GAMING X870-PLUS WIFI",
+    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-X870-PLUS-WIFI",
+    "versions": [
+      {
+        "version": "1816",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1805",
+        "date": "2026-09-30"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "TUF GAMING B850-BTF WIFI W",
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-btf-wifi-w/helpdesk_bios?model2Name=TUF-GAMING-B850-BTF-WIFI-W",
+    "versions": [
+      {
+        "version": "1816",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1804",
+        "date": "2026-09-21"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG STRIX B850-A GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "1816",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1804",
+        "date": "2026-09-21"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG STRIX B850-I GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "1817",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1805",
+        "date": "2026-10-16"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "ROG STRIX X870-I GAMING WIFI",
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870-i-gaming-wifi/helpdesk_bios/",
+    "versions": [
+      {
+        "version": "1817",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1805",
+        "date": "2026-09-30"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "TUF GAMING B850M-PLUS WIFI",
+    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-B850M-PLUS-WIFI",
+    "versions": [
+      {
+        "version": "1816",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1804",
+        "date": "2026-09-21"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "ASUS",
+    "model": "TUF GAMING B850-PLUS WIFI",
+    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-B850-PLUS-WIFI",
+    "versions": [
+      {
+        "version": "1816",
+        "date": "2026-12-10"
+      },
+      {
+        "version": "1804",
+        "date": "2026-09-21"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
     "vendor": "MSI",
     "model": "MAG B650 TOMAHAWK WIFI",
     "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/support#bios",
@@ -15,9 +148,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -35,9 +168,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -55,9 +188,123 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "B850M AORUS ELITE WIFI6E ICE",
+    "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/support",
+    "versions": [
+      {
+        "version": "F12",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F1",
+        "date": "2026-12-07"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "X870 EAGLE WIFI7",
+    "url": "https://www.gigabyte.com/Motherboard/X870-EAGLE-WIFI7-rev-1x/support",
+    "versions": [
+      {
+        "version": "F13",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F13G",
+        "date": "2026-10-19"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "X870 AORUS ELITE WIFI7 ICE",
+    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-ICE-rev-10-11/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F13",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F1",
+        "date": "2026-12-07"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "X870 AORUS STEALTH ICE",
+    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F10",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F10E",
+        "date": "2026-10-19"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "B850M EAGLE WIFI6E ICE",
+    "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-10/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F10",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F1",
+        "date": "2026-12-07"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "B850M GAMING X WIFI6E",
+    "url": "https://www.gigabyte.com/Motherboard/B850M-GAMING-X-WIFI6E-rev-10/support",
+    "versions": [
+      {
+        "version": "F11",
+        "date": "2026-12-07"
+      },
+      {
+        "version": "F1",
+        "date": "2026-12-07"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -74,9 +321,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -93,9 +340,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -112,9 +359,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -131,9 +378,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -150,9 +397,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -169,9 +416,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -189,9 +436,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -209,9 +456,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -229,9 +476,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -249,9 +496,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -268,9 +515,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -287,9 +534,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -306,9 +553,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -325,9 +572,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -345,9 +592,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -365,9 +612,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -384,9 +631,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -404,9 +651,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -424,9 +671,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -444,9 +691,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -463,9 +710,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -483,9 +730,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -502,9 +749,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -521,9 +768,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -540,9 +787,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -559,9 +806,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -579,9 +826,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -598,9 +845,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -617,9 +864,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -636,28 +883,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "Z890 AORUS ELITE WIFI7 ICE",
-    "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-ELITE-WIFI7-ICE/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F21D",
-        "date": "2026-11-12"
-      },
-      {
-        "version": "F20",
-        "date": "2026-06-11"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -674,9 +902,28 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "Z890 AORUS ELITE WIFI7 ICE",
+    "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-ELITE-WIFI7-ICE/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F21D",
+        "date": "2026-11-11"
+      },
+      {
+        "version": "F20",
+        "date": "2026-06-10"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-10 23:55 CST",
+    "stale": false,
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -694,9 +941,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -714,9 +961,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -734,9 +981,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -754,256 +1001,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "B850M AORUS ELITE WIFI6E ICE",
-    "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/support",
-    "versions": [
-      {
-        "version": "F12E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F2",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "X870 EAGLE WIFI7",
-    "url": "https://www.gigabyte.com/Motherboard/X870-EAGLE-WIFI7-rev-1x/support",
-    "versions": [
-      {
-        "version": "F13G",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F12",
-        "date": "2026-05-21"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "X870 AORUS ELITE WIFI7 ICE",
-    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-ICE-rev-10-11/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F13E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F1",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "X870 AORUS STEALTH ICE",
-    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F10E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F9",
-        "date": "2026-05-21"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "B850M EAGLE WIFI6E ICE",
-    "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-10/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F10E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F1",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "B850M GAMING X WIFI6E",
-    "url": "https://www.gigabyte.com/Motherboard/B850M-GAMING-X-WIFI6E-rev-10/support",
-    "versions": [
-      {
-        "version": "F11E",
-        "date": "2026-10-19"
-      },
-      {
-        "version": "F1",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX B850-I GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "1805",
-        "date": "2026-10-16"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "TUF GAMING X870-PLUS WIFI",
-    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-X870-PLUS-WIFI",
-    "versions": [
-      {
-        "version": "1805",
-        "date": "2026-09-30"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX X870-I GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870-i-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "1805",
-        "date": "2026-09-30"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "TUF GAMING B850-BTF WIFI W",
-    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-btf-wifi-w/helpdesk_bios?model2Name=TUF-GAMING-B850-BTF-WIFI-W",
-    "versions": [
-      {
-        "version": "1804",
-        "date": "2026-09-21"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "ROG STRIX B850-A GAMING WIFI",
-    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi/helpdesk_bios/",
-    "versions": [
-      {
-        "version": "1804",
-        "date": "2026-09-21"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "TUF GAMING B850M-PLUS WIFI",
-    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-B850M-PLUS-WIFI",
-    "versions": [
-      {
-        "version": "1804",
-        "date": "2026-09-21"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
-  },
-  {
-    "vendor": "ASUS",
-    "model": "TUF GAMING B850-PLUS WIFI",
-    "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/helpdesk_bios?model2Name=TUF-GAMING-B850-PLUS-WIFI",
-    "versions": [
-      {
-        "version": "1804",
-        "date": "2026-09-21"
-      },
-      {
-        "version": "1686",
-        "date": "2026-07-02"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
-    "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1021,9 +1021,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1041,9 +1041,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "ASUS",
@@ -1060,9 +1060,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1080,9 +1080,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1100,9 +1100,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1120,9 +1120,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1140,9 +1140,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   },
   {
     "vendor": "MSI",
@@ -1160,8 +1160,8 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-09 21:01 CST",
+    "checked_at": "2026-12-10 23:55 CST",
     "stale": false,
-    "last_success_at": "2026-12-09 21:01 CST"
+    "last_success_at": "2026-12-10 23:55 CST"
   }
 ]

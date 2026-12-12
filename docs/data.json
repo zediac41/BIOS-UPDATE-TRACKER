@@ -14,9 +14,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -33,9 +33,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -52,9 +52,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -71,9 +71,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -90,9 +90,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -109,9 +109,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -128,9 +128,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -148,9 +148,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -168,9 +168,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -188,9 +188,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -207,9 +207,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -226,9 +226,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -245,28 +245,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "X870 AORUS STEALTH ICE",
-    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F10",
-        "date": "2026-12-07"
-      },
-      {
-        "version": "F10E",
-        "date": "2026-10-19"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
-    "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -283,9 +264,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -302,9 +283,28 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "X870 AORUS STEALTH ICE",
+    "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F10",
+        "date": "2026-12-06"
+      },
+      {
+        "version": "F10E",
+        "date": "2026-10-18"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-11 23:54 CST",
+    "stale": false,
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -321,9 +321,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -340,9 +340,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -359,9 +359,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -378,9 +378,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -397,9 +397,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -416,9 +416,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -436,9 +436,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -456,9 +456,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -476,9 +476,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -496,9 +496,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -515,9 +515,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -534,9 +534,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -553,9 +553,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -572,9 +572,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -592,9 +592,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -612,9 +612,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -631,9 +631,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -651,9 +651,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -671,9 +671,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -691,9 +691,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -710,9 +710,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -730,9 +730,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -749,9 +749,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -768,9 +768,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -787,9 +787,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -806,9 +806,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -826,9 +826,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -845,9 +845,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -864,9 +864,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -883,9 +883,28 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
+  },
+  {
+    "vendor": "GIGABYTE",
+    "model": "Z890 AORUS ELITE WIFI7 ICE",
+    "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-ELITE-WIFI7-ICE/support#Support-Bios",
+    "versions": [
+      {
+        "version": "F21D",
+        "date": "2026-11-12"
+      },
+      {
+        "version": "F20",
+        "date": "2026-06-11"
+      }
+    ],
+    "ok": true,
+    "checked_at": "2026-12-11 23:54 CST",
+    "stale": false,
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -902,28 +921,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
-  },
-  {
-    "vendor": "GIGABYTE",
-    "model": "Z890 AORUS ELITE WIFI7 ICE",
-    "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-ELITE-WIFI7-ICE/support#Support-Bios",
-    "versions": [
-      {
-        "version": "F21D",
-        "date": "2026-11-11"
-      },
-      {
-        "version": "F20",
-        "date": "2026-06-10"
-      }
-    ],
-    "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
-    "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -941,9 +941,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -961,9 +961,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -981,9 +981,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1001,9 +1001,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1021,9 +1021,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1041,9 +1041,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "ASUS",
@@ -1060,9 +1060,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1080,9 +1080,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1100,9 +1100,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1120,9 +1120,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1140,9 +1140,9 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   },
   {
     "vendor": "MSI",
@@ -1160,8 +1160,8 @@
       }
     ],
     "error": null,
-    "checked_at": "2026-12-10 23:55 CST",
+    "checked_at": "2026-12-11 23:54 CST",
     "stale": false,
-    "last_success_at": "2026-12-10 23:55 CST"
+    "last_success_at": "2026-12-11 23:54 CST"
   }
 ]

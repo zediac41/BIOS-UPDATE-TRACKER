@@ -15,9 +15,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.387,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -35,9 +39,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.664,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -55,9 +63,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.008,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -75,9 +87,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.076,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -95,9 +111,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.701,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -115,9 +135,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "us.msi.com",
+    "fetch_seconds": 2.402,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -134,9 +158,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -153,9 +177,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -172,9 +196,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -191,9 +215,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -210,9 +234,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -229,9 +253,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -248,9 +272,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -268,9 +292,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.074,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -288,9 +316,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.782,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -308,9 +340,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.601,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -328,11 +364,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 2.038,
+    "fetch_seconds": 1.498,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -350,11 +386,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.971,
+    "fetch_seconds": 0.686,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -372,11 +408,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 1.041,
+    "fetch_seconds": 0.605,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -394,11 +430,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 2.058,
+    "fetch_seconds": 0.755,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -416,11 +452,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 1.361,
+    "fetch_seconds": 0.786,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -438,11 +474,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 1.408,
+    "fetch_seconds": 0.638,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -459,9 +495,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -478,9 +514,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -497,9 +533,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -516,9 +552,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -535,9 +571,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -554,9 +590,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -574,9 +610,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.392,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -594,9 +634,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.899,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -614,9 +658,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.043,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -633,9 +681,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -652,9 +700,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -671,9 +719,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -690,9 +738,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -709,9 +757,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -729,9 +777,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.294,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -748,9 +800,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -768,9 +820,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.751,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -787,9 +843,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -806,9 +862,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -825,9 +881,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -844,9 +900,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -864,9 +920,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.13,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -884,11 +944,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.944,
+    "fetch_seconds": 0.78,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -906,11 +966,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 2.245,
+    "fetch_seconds": 0.837,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -928,11 +988,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 1.035,
+    "fetch_seconds": 0.825,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -950,11 +1010,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.894,
+    "fetch_seconds": 0.642,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -972,11 +1032,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 2.269,
+    "fetch_seconds": 0.761,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -994,9 +1054,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.697,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1014,9 +1078,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.055,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1034,9 +1102,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.889,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1054,9 +1126,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.854,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1074,9 +1150,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.771,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1094,9 +1174,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 2.031,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "ASUS",
@@ -1113,9 +1197,9 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:28 CST",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1133,9 +1217,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.445,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1153,9 +1241,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "us.msi.com",
+    "fetch_seconds": 2.75,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1173,9 +1265,13 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.616,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   },
   {
     "vendor": "MSI",
@@ -1193,8 +1289,12 @@
       }
     ],
     "error": null,
-    "checked_at": "2027-01-01 15:28 CST",
+    "fetch_attempts": 1,
+    "fetch_host": "www.msi.com",
+    "fetch_seconds": 1.674,
+    "fetch_mode": "headful",
+    "checked_at": "2027-01-01 15:46 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:28 CST"
+    "last_success_at": "2027-01-01 15:46 CST"
   }
 ]

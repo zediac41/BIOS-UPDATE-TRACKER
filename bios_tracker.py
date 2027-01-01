@@ -284,12 +284,13 @@ def _append_github_summary(results: list[dict], updated_at: str, vendor_timings=
     timed = [entry for entry in results if isinstance(entry.get("fetch_seconds"), (int, float))]
     if timed:
         lines.extend([
-            "", "### Gigabyte Fetch Details", "",
-            "| Board | Seconds | Method | Attempts |", "| --- | ---: | --- | ---: |",
+            "", "### Board Fetch Details", "",
+            "| Vendor | Board | Seconds | Method | Attempts |", "| --- | --- | ---: | --- | ---: |",
         ])
         for entry in sorted(timed, key=lambda item: item["fetch_seconds"], reverse=True):
             model = str(entry.get("model") or "").replace("|", "\\|").replace("\n", " ")
-            lines.append(f"| {model} | {entry['fetch_seconds']:.2f} | "
+            vendor = str(entry.get("vendor") or "").replace("|", "\\|").replace("\n", " ")
+            lines.append(f"| {vendor} | {model} | {entry['fetch_seconds']:.2f} | "
                          f"{entry.get('fetch_mode', '')} | {entry.get('fetch_attempts', '')} |")
 
     if stale:

@@ -96,13 +96,71 @@ class MsiFetchingTests(unittest.TestCase):
             msi._load_once(page, URL)
         page.wait_for_selector.assert_not_called()
 
-    def test_load_waits_for_the_new_table_and_has_no_fixed_sleeps(self):
+    def test_ready_page_returns_without_tab_clicks_or_missing_element_waits(self):
         page = MagicMock()
         page.goto.return_value = SimpleNamespace(status=200)
         page.content.return_value = DESKTOP
         msi._load_once(page, URL)
-        self.assertIn("table.specTable", page.wait_for_selector.call_args.args[0])
+        self.assertEqual(page.goto.call_args.kwargs['wait_until'], 'commit')
+        page.wait_for_selector.assert_not_called()
+        page.locator.assert_not_called()
+        page.get_by_text.assert_not_called()
         page.wait_for_timeout.assert_not_called()
+
+    def test_loading_page_returns_when_bios_rows_arrive(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.side_effect = ['<body>Loading</body>', DESKTOP]
+        msi._load_once(page, URL)
+        page.wait_for_selector.assert_called_once()
+        self.assertEqual(page.wait_for_selector.call_args.kwargs['state'], 'attached')
+        page.locator.assert_not_called()
+
+    def test_selected_bios_tab_is_not_reloaded(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.side_effect = ['<body>Loading</body>', '<body>Loading</body>', DESKTOP]
+        page.locator.return_value.is_visible.return_value = False
+        tab = page.get_by_role.return_value.first
+        tab.is_visible.return_value = True
+        tab.get_attribute.return_value = 'true'
+        msi._load_once(page, URL)
+        tab.click.assert_not_called()
+        page.get_by_text.return_value.first.click.assert_not_called()
+
+    def test_inactive_bios_tab_is_clicked_when_visible(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.side_effect = ['<body>Loading</body>', '<body>Loading</body>', DESKTOP]
+        page.locator.return_value.is_visible.return_value = False
+        tab = page.get_by_role.return_value.first
+        tab.is_visible.return_value = True
+        tab.get_attribute.return_value = 'false'
+        msi._load_once(page, URL)
+        tab.click.assert_called_once_with(timeout=1000)
+
+    def test_mobile_duplicates_are_not_mistaken_for_two_releases(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.side_effect = [MOBILE + MOBILE, DESKTOP]
+        msi._load_once(page, URL)
+        page.wait_for_selector.assert_called_once()
+
+    def test_single_real_release_is_still_supported_after_readiness_wait(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.return_value = MOBILE
+        page.locator.return_value.nth.return_value.wait_for.side_effect = msi.PlaywrightTimeoutError('one release')
+        with patch.object(msi, '_save_debug_html'):
+            html = msi._fetch_html_with_page(page, URL)
+        self.assertEqual(len(msi._parse_bios_rows(html)), 1)
+
+    def test_driver_table_is_not_a_ready_bios_page(self):
+        page = MagicMock()
+        page.goto.return_value = SimpleNamespace(status=200)
+        page.content.side_effect = [DESKTOP.replace('AMI BIOS', 'Chipset Driver'), DESKTOP]
+        msi._load_once(page, URL)
+        page.wait_for_selector.assert_called_once()
 
     def test_empty_or_denied_first_host_tries_existing_alternate(self):
         for first_html in ("<body>Support is loading</body>", DENIED):
@@ -125,6 +183,15 @@ class MsiFetchingTests(unittest.TestCase):
                 msi._fetch_html_with_page(page, URL)
         self.assertEqual(save.call_count, 2)
 
+    def test_fetch_statistics_record_alternate_host_attempts(self):
+        page = MagicMock()
+        page.content.return_value = DESKTOP
+        stats = {}
+        with patch.object(msi, '_load_once', side_effect=[RuntimeError('http:403'), None]), \
+                patch.object(msi, '_save_debug_html'):
+            self.assertEqual(msi._fetch_html_with_page(page, URL, stats=stats), DESKTOP)
+        self.assertEqual(stats, {'fetch_attempts': 2, 'fetch_host': 'us.msi.com'})
+
     def test_latest_two_returns_failed_result_when_both_hosts_fail(self):
         with patch.object(msi, "_fetch_html", side_effect=RuntimeError("msi:fetch-failed; http:403")):
             result = msi.latest_two("Test", URL)
@@ -143,7 +210,23 @@ class MsiFetchingTests(unittest.TestCase):
         self.assertFalse(results[0]["ok"])
         self.assertTrue(results[1]["ok"])
         self.assertEqual(results[1]["versions"][0]["version"], "7D75v1R4")
+        self.assertEqual(results[0]['fetch_mode'], 'failed')
+        self.assertGreaterEqual(results[1]['fetch_seconds'], 0)
+        self.assertEqual(context.new_page.call_count, 2)
+        self.assertEqual(page.close.call_count, 2)
         context.close.assert_called_once()
+        browser.close.assert_called_once()
+
+    def test_page_close_error_does_not_stop_the_next_board(self):
+        browser, context, page = MagicMock(), MagicMock(), MagicMock()
+        context.new_page.return_value = page
+        page.close.side_effect = RuntimeError('page already closed')
+        with patch.object(msi, 'sync_playwright'), \
+                patch.object(msi, '_new_context', return_value=(browser, context)), \
+                patch.object(msi, '_fetch_html_with_page', return_value=DESKTOP), \
+                patch.object(msi, '_save_debug_html'):
+            results = msi.latest_many([{'model': 'One', 'url': URL}, {'model': 'Two', 'url': URL}])
+        self.assertTrue(all(result['ok'] for result in results))
         browser.close.assert_called_once()
 
 

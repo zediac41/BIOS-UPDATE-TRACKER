@@ -241,7 +241,7 @@ def _error_details_html(error: str | None) -> str:
         '  </details>'
     )
 
-def _append_github_summary(results: list[dict], updated_at: str):
+def _append_github_summary(results: list[dict], updated_at: str, vendor_timings=None):
     summary_path = os.getenv("GITHUB_STEP_SUMMARY")
     if not summary_path:
         return
@@ -274,6 +274,23 @@ def _append_github_summary(results: list[dict], updated_at: str):
         f"- Showing last good result: {len(stale)}",
         f"- Failed with no backup: {len(failed)}",
     ]
+
+    if vendor_timings:
+        lines.extend([
+            "", "### Scraper Time", "",
+            "| Vendor | Seconds |", "| --- | ---: |",
+            *[f"| {vendor.upper()} | {seconds:.1f} |" for vendor, seconds in vendor_timings.items()],
+        ])
+    timed = [entry for entry in results if isinstance(entry.get("fetch_seconds"), (int, float))]
+    if timed:
+        lines.extend([
+            "", "### Gigabyte Fetch Details", "",
+            "| Board | Seconds | Method | Attempts |", "| --- | ---: | --- | ---: |",
+        ])
+        for entry in sorted(timed, key=lambda item: item["fetch_seconds"], reverse=True):
+            model = str(entry.get("model") or "").replace("|", "\\|").replace("\n", " ")
+            lines.append(f"| {model} | {entry['fetch_seconds']:.2f} | "
+                         f"{entry.get('fetch_mode', '')} | {entry.get('fetch_attempts', '')} |")
 
     if stale:
         lines.extend([
@@ -481,6 +498,12 @@ def main(render_only=False):
         return
 
     results: list[dict] = []
+    vendor_timings = {}
+
+    def record_vendor_time(vendor, started):
+        seconds = time.perf_counter() - started
+        vendor_timings[vendor] = seconds
+        print(f"[{vendor}] finished in {seconds:.1f}s", file=sys.stderr, flush=True)
 
     def normalize_model(item):
         if isinstance(item, dict):
@@ -495,6 +518,8 @@ def main(render_only=False):
             print(f"Unknown vendor key: {vkey}", file=sys.stderr)
             continue
 
+        vendor_started = time.perf_counter()
+
         normalized_items = []
         for item in (models or []):
             model, override_url = normalize_model(item)
@@ -508,6 +533,7 @@ def main(render_only=False):
                 print(f"[{vkey}] {item['model']} ...", file=sys.stderr)
             try:
                 results.extend(batch_func(normalized_items))
+                record_vendor_time(vkey, vendor_started)
                 continue
             except Exception as e:
                 print(f"[{vkey}] batch scrape failed, falling back: {e}", file=sys.stderr)
@@ -531,13 +557,14 @@ def main(render_only=False):
                 }
             results.append(res)
             time.sleep(0.3)
+        record_vendor_time(vkey, vendor_started)
 
     now = datetime.datetime.now(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d %H:%M %Z")
     _apply_last_good_fallback(results, previous_results, now)
 
     render_site(cfg, results, now, docs)
     data_path.write_text(json.dumps(_sort_results_newest_first(results), indent=2), encoding="utf-8")
-    _append_github_summary(results, now)
+    _append_github_summary(results, now, vendor_timings)
     print("Done. Wrote docs/index.html and docs/data.json")
 
 

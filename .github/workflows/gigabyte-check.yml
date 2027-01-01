@@ -1,11 +1,15 @@
-name: Check Gigabyte parser
+name: Check Gigabyte scraper
 
 on:
   pull_request:
     paths:
       - 'vendors/gigabyte.py'
-      - 'tests/test_gigabyte.py'
+      - 'bios_tracker.py'
+      - 'tests/test_gigabyte*.py'
+      - 'tests/check_gigabyte_live.py'
+      - 'tests/test_summary.py'
       - 'tests/fixtures/gigabyte_bios_rows.html'
+      - '.github/workflows/pages.yml'
       - '.github/workflows/gigabyte-check.yml'
   workflow_dispatch:
 
@@ -15,7 +19,10 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
+    env:
+      GIGABYTE_BATCH_TRY_HEADLESS: "1"
+      GIGABYTE_PROFILE_DIR: /tmp/gigabyte-check-profile
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -23,7 +30,7 @@ jobs:
           sparse-checkout: |
             vendors
             tests
-            requirements.txt
+            docs
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -32,7 +39,22 @@ jobs:
           cache: 'pip'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
 
-      - name: Test release boundaries and dates
-        run: python -B -m unittest discover -s tests -p test_gigabyte.py
+      - name: Run regression tests
+        run: python -B -m unittest discover -s tests
+
+      - name: Benchmark all configured Gigabyte boards without publishing
+        run: xvfb-run -a python -B -u tests/check_gigabyte_live.py
+
+      - name: Upload benchmark and source pages
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: gigabyte-benchmark
+          path: cache/gigabyte-debug
+          if-no-files-found: ignore
+          retention-days: 7

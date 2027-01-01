@@ -7,6 +7,8 @@
 import os, re, time, json, sys, datetime as dt
 from pathlib import Path
 from urllib.parse import urlsplit
+from contextlib import ExitStack
+import requests
 from bs4 import BeautifulSoup
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
@@ -277,6 +279,17 @@ def _is_block(html: str) -> bool:
     return False
 
 # ---------- Fetch with Playwright ----------
+def _http_session():
+    session = requests.Session()
+    session.headers.update({"User-Agent": _UA, "Accept-Language": "en-US,en;q=0.9"})
+    return session
+
+def _fetch_with_http(session, url: str):
+    response = session.get(url, timeout=(5, 12))
+    _save_html_if_requested(url, response.text)
+    response.raise_for_status()
+    return response.text
+
 def _save_html_if_requested(url: str, html: str):
     save_html = bool(os.getenv("GIGABYTE_SAVE_HTML"))
     if not save_html:
@@ -347,17 +360,46 @@ def _close_context(ctx, browser):
 def _fetch_with_page(page, url: str):
     timeout_ms = int(os.getenv("GIGABYTE_TIMEOUT_MS", "30000"))
     navigation_timed_out = False
+    response = None
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+        response = page.goto(url, wait_until="commit", timeout=timeout_ms)
     except PlaywrightTimeoutError:
         # Gigabyte can leave third-party requests hanging after the useful page
         # content has arrived. Continue and inspect that content before failing.
         navigation_timed_out = True
 
+    if response is not None and response.status >= 400:
+        _save_html_if_requested(url, page.content())
+        raise RuntimeError(f"http:{response.status} Gigabyte support request failed")
+
+    def ready_html():
+        html = page.content()
+        if _is_block(html):
+            _save_html_if_requested(url, html)
+            raise RuntimeError("block-page")
+        if len(_parse_versions(html)) >= 2:
+            _save_html_if_requested(url, html)
+            return html
+        return None
+
+    html = ready_html()
+    if html is not None:
+        return html
+    try:
+        page.wait_for_selector("tr.item-group .item-version", state="attached", timeout=5000)
+    except PlaywrightTimeoutError:
+        pass
+    html = ready_html()
+    if html is not None:
+        return html
+
     # Cookies/consent (best-effort)
     for sel in ("text=Accept All", "text=I Agree", "text=Accept", "button:has-text('Accept')"):
         try:
-            page.locator(sel).first.click(timeout=1500); break
+            control = page.locator(sel).first
+            if control.is_visible():
+                control.click(timeout=1200)
+                break
         except Exception:
             pass
 
@@ -371,7 +413,11 @@ def _fetch_with_page(page, url: str):
         "text=/\\bBIOS\\b/i",
     ):
         try:
-            page.locator(sel).first.click(timeout=1800); tried = True; break
+            control = page.locator(sel).first
+            if control.is_visible():
+                control.click(timeout=1200)
+                tried = True
+                break
         except Exception:
             pass
 
@@ -379,7 +425,13 @@ def _fetch_with_page(page, url: str):
     if not tried:
         page.mouse.wheel(0, 1200)
 
-    page.wait_for_timeout(1800)
+    try:
+        page.wait_for_selector(
+            "tr.item-group .item-date, #support-dl-bios a[href*='FileList']",
+            state="attached", timeout=8000,
+        )
+    except PlaywrightTimeoutError:
+        pass
     html = page.content()
     _save_html_if_requested(url, html)
     if navigation_timed_out and len(html) < 10_000:
@@ -415,21 +467,43 @@ def _combined_attempt_errors(errors: list[str], fallback: str) -> str:
             unique.append(err)
     return "; ".join(unique[-4:]) or fallback
 
-def _latest_two_with_fetchers(model: str, override_url: str = None, *, fetch_headless=None, fetch_headful=None):
+def _latest_two_with_fetchers(model: str, override_url: str = None, *, fetch_http=None, fetch_headless=None, fetch_headful=None):
     urls = [override_url] if override_url else list(_candidates(model))
     force_headful = _env_flag("GIGABYTE_FORCE_HEADFUL")
     last_err = None
     errors = []
+    started = time.perf_counter()
+    attempts = 0
+
+    def success(items, url, mode):
+        return {"vendor": "GIGABYTE", "model": model, "url": url,
+                "versions": items[:2], "ok": True, "fetch_mode": mode,
+                "fetch_seconds": round(time.perf_counter() - started, 3), "fetch_attempts": attempts}
 
     for base in urls:
         for url in _variants(base):
+            if not force_headful and fetch_http:
+                try:
+                    attempts += 1
+                    html = fetch_http(url)
+                    if _is_block(html):
+                        raise RuntimeError("block-page(http)")
+                    items = _parse_versions(html)
+                    if len(items) >= 2:
+                        return success(items, url, "http")
+                    last_err = "http:incomplete-bios-list"
+                    errors.append(last_err)
+                except Exception as e:
+                    last_err = _format_attempt_error("http", e)
+                    errors.append(last_err)
             if not force_headful and fetch_headless:
                 try:
+                    attempts += 1
                     html = fetch_headless(url)
                     if _is_block(html): raise RuntimeError("block-page(headless)")
                     items = _parse_versions(html)
                     if items:
-                        return {"vendor":"GIGABYTE","model":model,"url":url,"versions":items[:2],"ok":True}
+                        return success(items, url, "headless")
                     last_err = "headless:parse:no-versions"
                     errors.append(last_err)
                 except Exception as e:
@@ -440,62 +514,71 @@ def _latest_two_with_fetchers(model: str, override_url: str = None, *, fetch_hea
             for attempt in range(1, headful_attempts + 1):
                 mode = "headful" if headful_attempts == 1 else f"headful#{attempt}"
                 try:
+                    attempts += 1
                     html = fetch_headful(url)
                     if _is_block(html):
                         raise RuntimeError("block-page(headful)")
                     items = _parse_versions(html)
                     if items:
-                        return {"vendor":"GIGABYTE","model":model,"url":url,"versions":items[:2],"ok":True}
+                        return success(items, url, "headful")
                     last_err = f"{mode}:parse:no-versions"
                     errors.append(last_err)
                 except Exception as e:
                     last_err = _format_attempt_error(mode, e)
                     errors.append(last_err)
 
-                if "block-page" in (last_err or ""):
+                if any(reason in (last_err or "") for reason in ("block-page", "http:403", "http:404")):
                     break
                 if attempt < headful_attempts:
                     time.sleep(1.0)
 
     return {
         "vendor":"GIGABYTE","model":model,"url":urls[0] if urls else "",
-        "versions":[], "ok":False, "error": _combined_attempt_errors(errors, last_err or "fetch/parse failed")[:240]
+        "versions":[], "ok":False, "error": _combined_attempt_errors(errors, last_err or "fetch/parse failed")[:240],
+        "fetch_mode": "failed", "fetch_seconds": round(time.perf_counter() - started, 3), "fetch_attempts": attempts,
     }
 
 # ---------- Public API ----------
 def latest_two(model: str, override_url: str = None):
     force_headful = _env_flag("GIGABYTE_FORCE_HEADFUL")
-    return _latest_two_with_fetchers(
-        model,
-        override_url=override_url,
-        fetch_headless=None if force_headful else (lambda url: _fetch_with_playwright(url, headful=False)),
-        fetch_headful=lambda url: _fetch_with_playwright(url, headful=True),
-    )
+    with _http_session() as session:
+        return _latest_two_with_fetchers(
+            model,
+            override_url=override_url,
+            fetch_http=(lambda url: _fetch_with_http(session, url)) if _env_flag("GIGABYTE_HTTP_FIRST", True) else None,
+            fetch_headless=None if force_headful else (lambda url: _fetch_with_playwright(url, headful=False)),
+            fetch_headful=lambda url: _fetch_with_playwright(url, headful=True),
+        )
 
 def latest_many(items):
     results = []
     try_headless = _env_flag("GIGABYTE_BATCH_TRY_HEADLESS", default=True)
     force_headful = _env_flag("GIGABYTE_FORCE_HEADFUL")
 
-    with sync_playwright() as p:
+    with _http_session() as session, ExitStack() as stack:
+        p = None
         headless_ctx = headless_browser = headless_page = None
         headful_ctx = headful_browser = headful_page = None
 
         try:
-            if try_headless and not force_headful:
-                headless_ctx, headless_browser, headless_page = _open_context(p, headful=False)
-                headless_page.close()
-                headless_page = None
+            def engine():
+                nonlocal p
+                if p is None:
+                    p = stack.enter_context(sync_playwright())
+                return p
 
             def fetch_headless(url: str):
+                nonlocal headless_ctx, headless_browser, headless_page
                 if headless_ctx is None:
-                    raise RuntimeError("headless disabled")
+                    headless_ctx, headless_browser, headless_page = _open_context(engine(), headful=False)
+                    headless_page.close()
+                    headless_page = None
                 return _fetch_with_fresh_page(headless_ctx, url)
 
             def fetch_headful(url: str):
                 nonlocal headful_ctx, headful_browser, headful_page
                 if headful_ctx is None:
-                    headful_ctx, headful_browser, headful_page = _open_context(p, headful=True)
+                    headful_ctx, headful_browser, headful_page = _open_context(engine(), headful=True)
                     headful_page.close()
                     headful_page = None
                 return _fetch_with_fresh_page(headful_ctx, url)
@@ -507,6 +590,7 @@ def latest_many(items):
                     results.append(_latest_two_with_fetchers(
                         model,
                         override_url=override_url,
+                        fetch_http=(lambda url: _fetch_with_http(session, url)) if _env_flag("GIGABYTE_HTTP_FIRST", True) else None,
                         fetch_headless=None if (force_headful or not try_headless) else fetch_headless,
                         fetch_headful=fetch_headful,
                     ))
@@ -515,6 +599,10 @@ def latest_many(items):
                         "vendor":"GIGABYTE","model":model,"url":override_url or "",
                         "versions":[], "ok":False, "error": str(e)[:200]
                     })
+                result = results[-1]
+                print(f"[gigabyte] {model}: {'ok' if result.get('ok') else 'failed'}; "
+                      f"{result.get('fetch_seconds', 0):.3f}s; {result.get('fetch_mode', 'failed')}; "
+                      f"{result.get('fetch_attempts', 0)} attempts", file=sys.stderr, flush=True)
         finally:
             if headless_ctx:
                 _close_context(headless_ctx, headless_browser)

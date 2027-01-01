@@ -22,6 +22,7 @@ jobs:
       actions: write
       contents: write
     env:
+      PYTHONUNBUFFERED: "1"
       GIGABYTE_BATCH_TRY_HEADLESS: "1"
       GIGABYTE_PROFILE_DIR: /tmp/gigabyte-profile
       GIGABYTE_SAVE_HTML: "1"
@@ -30,7 +31,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Set up Python
         uses: actions/setup-python@v6

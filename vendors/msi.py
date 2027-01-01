@@ -1,12 +1,14 @@
 from __future__ import annotations
 import os
 import re
+import sys
+import time
 from pathlib import Path
 from typing import Optional, List, Dict, Any
 from urllib.parse import urlparse, urlunparse
 
 from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_playwright
 
 _UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -114,50 +116,103 @@ def _new_context(playwright, headful: bool):
     return browser, ctx
 
 def _block_heavy_assets(ctx):
+    tracker_hosts = ("doubleclick.net", "google-analytics.com", "googleadservices.com", "googletagmanager.com")
+
     def route_handler(route):
-        if route.request.resource_type in {"image", "media", "font"}:
+        if (route.request.resource_type in {"image", "media", "font"}
+                or any(host in route.request.url.lower() for host in tracker_hosts)):
             route.abort()
         else:
             route.continue_()
     ctx.route("**/*", route_handler)
 
 def _load_once(page, u: str):
-    response = page.goto(_ensure_bios_anchor(u), wait_until="domcontentloaded")
+    response = page.goto(_ensure_bios_anchor(u), wait_until="commit")
     if response is not None and response.status >= 400:
         raise RuntimeError(f"http:{response.status} MSI support page request failed")
-    error = _page_error(page.content())
-    if error:
-        raise RuntimeError(error)
+
+    def ready():
+        html = page.content()
+        error = _page_error(html)
+        if error:
+            raise RuntimeError(error)
+        return len(_parse_bios_rows(html)) >= 2
+
+    if ready():
+        return
+    # Wait for the support UI, not unrelated scripts or an absent cookie banner.
+    page.wait_for_selector(
+        "#support-sub-tab-bios, a[href*='#bios'], table.specTable tbody td, "
+        "section.spec span:has-text('BIOS'), .spec span:has-text('BIOS')",
+        state="attached", timeout=20000,
+    )
+    if ready():
+        return
 
     # Cookie banner
     try:
-        page.locator("#onetrust-accept-btn-handler").click(timeout=1500)
+        control = page.locator("#onetrust-accept-btn-handler")
+        if control.is_visible():
+            control.click(timeout=1000)
     except Exception:
         pass
 
-    # Ensure BIOS tab is active
-    try:
-        page.get_by_text("BIOS", exact=True).first.click(timeout=2500)
-    except Exception:
+    # New pages expose the selected tab; do not reload an already active panel.
+    for control in (
+        page.get_by_role("tab", name="BIOS", exact=True).first,
+        page.get_by_text("BIOS", exact=True).first,
+        page.locator("a[href*='#bios']").first,
+    ):
         try:
-            page.locator("a[href*='#bios']").first.click(timeout=1500)
+            if control.is_visible():
+                if control.get_attribute("aria-selected") != "true":
+                    control.click(timeout=1000)
+                break
         except Exception:
             pass
 
     # MSI replaced its span grid with accessible tables in December 2026.
     page.wait_for_selector(
-        "table.specTable tbody td, section.spec span:has-text('BIOS'), .spec span:has-text('BIOS')",
-        timeout=20000,
+        "table.specTable:has(caption:has-text('BIOS')) tbody td, "
+        "section.spec span:has-text('BIOS'), .spec span:has-text('BIOS')",
+        state="attached", timeout=20000,
     )
+    if not ready():
+        # A single genuine release is supported, but allow a second table to
+        # arrive before treating the first rendered row as the complete list.
+        try:
+            page.locator("table.specTable:not(.specTable--mobile):has(caption:has-text('BIOS'))").nth(1).wait_for(
+                state="attached", timeout=3000,
+            )
+        except PlaywrightTimeoutError:
+            pass
 
-def _fetch_html_with_page(page, url: str) -> str:
+def _request_pacer():
+    interval = max(0.0, float(os.getenv("MSI_REQUEST_INTERVAL_SECONDS", "2")))
+    next_allowed = 0.0
+
+    def wait():
+        nonlocal next_allowed
+        delay = next_allowed - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+        next_allowed = time.monotonic() + interval
+
+    return wait
+
+
+def _fetch_html_with_page(page, url: str, stats=None, wait_for_request=None) -> str:
     url_https = _force_https(url)
     candidates = [
         _ensure_bios_anchor(_with_host(url_https, host))
         for host in _host_candidates(url_https)
     ]
     errors = []
-    for cand in candidates:
+    for index, cand in enumerate(candidates):
+        if wait_for_request is not None:
+            wait_for_request()
+        if stats is not None:
+            stats["fetch_attempts"] = stats.get("fetch_attempts", 0) + 1
         try:
             _load_once(page, cand)
             html = page.content()
@@ -166,6 +221,8 @@ def _fetch_html_with_page(page, url: str) -> str:
                 raise RuntimeError(error)
             if not _parse_bios_rows(html):
                 raise RuntimeError("parse:no-versions")
+            if stats is not None:
+                stats["fetch_host"] = urlparse(cand).netloc
             return html
         except Exception as exc:
             detail = str(exc).splitlines()[0] if str(exc) else type(exc).__name__
@@ -175,16 +232,20 @@ def _fetch_html_with_page(page, url: str) -> str:
                 _save_debug_html(f"{slug}--{urlparse(cand).netloc}", page.content())
             except Exception:
                 pass
+            if index + 1 < len(candidates) and any(code in str(exc) for code in ("http:403", "http:429")):
+                print("[msi] Support request denied or rate limited; cooling down before alternate host",
+                      file=sys.stderr, flush=True)
+                time.sleep(10)
             continue
     raise RuntimeError("msi:fetch-failed; " + "; ".join(errors))
 
-def _fetch_html(url: str, timeout_ms: int = 50000) -> str:
+def _fetch_html(url: str, timeout_ms: int = 50000, stats=None) -> str:
     with sync_playwright() as p:
         browser, ctx = _new_context(p, _headful_enabled())
         page = ctx.new_page()
         page.set_default_timeout(timeout_ms)
         try:
-            return _fetch_html_with_page(page, url)
+            return _fetch_html_with_page(page, url, stats=stats, wait_for_request=_request_pacer())
         finally:
             ctx.close()
             browser.close()
@@ -338,6 +399,17 @@ def _result_from_html(model_name: str, final_url: str, html_text: str) -> Dict[s
     }
 
 # ---------- public API ----------
+def _with_fetch_stats(result, started, stats):
+    result.update(stats)
+    result["fetch_seconds"] = round(time.perf_counter() - started, 3)
+    result["fetch_mode"] = ("headful" if _headful_enabled() else "headless") if result.get("ok") else "failed"
+    result.setdefault("fetch_attempts", 0)
+    print(f"[msi] {result['model']}: {'ok' if result.get('ok') else 'failed'}; "
+          f"{result['fetch_seconds']:.3f}s; {result['fetch_mode']}; "
+          f"{result['fetch_attempts']} attempts", file=sys.stderr, flush=True)
+    return result
+
+
 def latest_two(model_name: str, override_url: Optional[str] = None) -> Dict:
     """
     Returns latest two BIOS entries (Beta allowed, but version printed without Beta tag).
@@ -354,21 +426,21 @@ def latest_two(model_name: str, override_url: Optional[str] = None) -> Dict:
         }
 
     final_url = _ensure_bios_anchor(_force_https(url0))
+    started, stats = time.perf_counter(), {}
     try:
-        html_text = _fetch_html(final_url)
+        html_text = _fetch_html(final_url, stats=stats)
     except Exception as exc:
-        return {
+        return _with_fetch_stats({
             "vendor": "MSI", "model": model_name, "url": final_url,
             "ok": False, "versions": [], "error": str(exc)[:500],
-        }
-    return _result_from_html(model_name, final_url, html_text)
+        }, started, stats)
+    return _with_fetch_stats(_result_from_html(model_name, final_url, html_text), started, stats)
 
 def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
     with sync_playwright() as p:
         browser, ctx = _new_context(p, _headful_enabled())
-        page = ctx.new_page()
-        page.set_default_timeout(50000)
+        wait_for_request = _request_pacer()
         try:
             for item in items:
                 model_name = str(item.get("model") or "").strip()
@@ -386,18 +458,29 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                     continue
 
                 final_url = _ensure_bios_anchor(_force_https(str(url0)))
+                started, stats = time.perf_counter(), {}
+                page = None
                 try:
-                    html_text = _fetch_html_with_page(page, final_url)
-                    results.append(_result_from_html(model_name, final_url, html_text))
+                    page = ctx.new_page()
+                    page.set_default_timeout(50000)
+                    html_text = _fetch_html_with_page(page, final_url, stats=stats, wait_for_request=wait_for_request)
+                    result = _result_from_html(model_name, final_url, html_text)
                 except Exception as e:
-                    results.append({
+                    result = {
                         "vendor": "MSI",
                         "model": model_name,
                         "url": final_url,
                         "ok": False,
                         "versions": [],
                         "error": str(e)[:500],
-                    })
+                    }
+                finally:
+                    if page is not None:
+                        try:
+                            page.close()
+                        except Exception:
+                            pass
+                results.append(_with_fetch_stats(result, started, stats))
         finally:
             ctx.close()
             browser.close()

@@ -2,10 +2,11 @@
 # GIGABYTE BIOS scraper (latest TWO BIOS versions) – updated for new site layout (Dec 2025)
 # - Handles /support, /support#dl, and legacy #support-dl-bios anchors
 # - Parses BIOS cards/rows even when the href isn't a direct FileList zip
-# - Extracts nearest date around the version token, sorts by date then F-number
+# - Keeps each version/date within its release row, sorts by date then F-number
 
 import os, re, time, json, sys, datetime as dt
 from pathlib import Path
+from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
@@ -147,9 +148,27 @@ def _window(txt: str, start: int, end: int, radius: int = 300) -> tuple[str,int]
     return txt[a:b], (start - a)
 
 # ---------- Parsing ----------
+def _release_block(control):
+    row = control.find_parent("tr")
+    if row is not None:
+        return row
+    block = control
+    for _ in range(4):
+        if block is None or block.name in {"tbody", "table", "body", "html", "[document]"}:
+            break
+        if block.select_one(".item-version, [data-label='Version']") is not None:
+            return block
+        text = block.get_text(" ", strip=True)
+        versions = {match.group(0).upper() for match in _PAT_F.finditer(text)}
+        if len(versions) == 1 and _nearest_date_iso(text, 0):
+            return block
+        block = block.parent
+    return None
+
 def _parse_versions(html: str):
     soup = BeautifulSoup(html, "html.parser")
     root = _bios_root(soup)
+    explicit_bios_section = root is not soup and "bios" in str(root.get("id", "")).lower()
     results = []
 
     # Prefer elements that have a visible "Download" for BIOS rows/cards
@@ -159,70 +178,68 @@ def _parse_versions(html: str):
     )
 
     for a in anchors:
-        txt = (a.get_text(" ", strip=True) or "")
+        txt = a.get_text(" ", strip=True) or a.get("aria-label", "") or a.get("title", "")
         href = a.get("href","")
         # Skip obvious non-download UI
         if not href and "download" not in txt.lower(): 
             continue
 
-        # Walk up to find the item/card row text (usually includes BIOS + Version + Date)
-        block = a
-        blk_text = ""
-        for _ in range(4):
-            if block is None: break
-            candidate = block.get_text(" ", strip=True) or ""
-            if len(candidate) > len(blk_text):
-                blk_text = candidate
-            block = block.parent
+        # Never widen a release row to the whole table: F1 can otherwise borrow
+        # F12's date, including through a plain substring search for "F1".
+        block = _release_block(a)
+        if block is None:
+            continue
+        blk_text = block.get_text(" ", strip=True)
 
         low = blk_text.lower()
-        href_low = (href or "").lower()
+        href_path = urlsplit(href or "").path
+        href_low = href_path.lower()
         is_bios_download = (
             "/filelist/bios/" in href_low
             or "filelist/bios" in href_low
             or "_bios_" in href_low
         )
+        if "/filelist/" in href_low and "/filelist/bios/" not in href_low:
+            continue
         # Require a BIOS context around the control to avoid grabbing drivers/utilities
-        if ("bios" not in low) and ("uefi" not in low) and not is_bios_download:
+        if not explicit_bios_section and ("bios" not in low) and ("uefi" not in low) and not is_bios_download:
             continue
 
-        # Version: prefer in href (Fxx), else in the block text
-        ver = None
-        m = _PAT_F.search(href or "")
+        # The explicit version/date fields are authoritative. Legacy cards may
+        # identify the version in the archive filename or a single visible token.
+        version_cell = block.select_one(".item-version, [data-label='Version']")
+        version_text = version_cell.get_text(" ", strip=True) if version_cell is not None else ""
+        m = _PAT_F.search(version_text)
+        if not m and version_cell is not None:
+            continue
         if not m:
-            m = _PAT_F.search(blk_text)
+            matches = list(_PAT_F.finditer(href_path.rsplit("/", 1)[-1]))
+            m = matches[-1] if matches else None
+        if not m:
+            matches = list(_PAT_F.finditer(blk_text))
+            if len({match.group(0).upper() for match in matches}) == 1:
+                m = matches[0]
         if not m:
             continue
         ver = m.group(0).upper()
 
-        # Find nearest date in the same text block
-        idx = blk_text.upper().find(ver)
-        if idx < 0: idx = max(0, len(blk_text)//2)
-        date_iso = _nearest_date_iso(blk_text, idx)
-        if not date_iso:
-            # Some pages put date in a sibling row; peek immediate parent text
-            parent = a.parent
-            if parent is not None:
-                sib_text = parent.get_text(" ", strip=True)
-                date_iso = _nearest_date_iso(sib_text, 0)
+        date_cell = block.select_one(".item-date, [data-label='Date']")
+        if date_cell is not None:
+            date_iso = _nearest_date_iso(date_cell.get_text(" ", strip=True), 0)
+        else:
+            # Exact token matching keeps F1 distinct from F10/F11/F12/F13.
+            token = next((match for match in _PAT_F.finditer(blk_text)
+                          if match.group(0).upper() == ver), None)
+            date_iso = _nearest_date_iso(blk_text, token.start() if token else 0)
         if not date_iso:
             continue
 
         # Mark Beta tag if it appears near the block
-        if ("beta" in low) and ("BETA" not in ver):
+        beta_text = version_text.lower() if version_cell is not None else low
+        if ("beta" in beta_text) and ("BETA" not in ver):
             ver = f"{ver} (Beta version)"
 
         results.append({"version": ver, "date": date_iso})
-
-    # Fallback: scan BIOS section text for Fxx near a date
-    if not results:
-        flat = root.get_text(" ", strip=True)
-        if "bios" in flat.lower():
-            for m in _PAT_F.finditer(flat):
-                win, center = _window(flat, m.start(), m.end(), radius=320)
-                date_iso = _nearest_date_iso(win, center)
-                if date_iso:
-                    results.append({"version": m.group(0).upper(), "date": date_iso})
 
     # Deduplicate (first occurrence wins)
     seen, uniq = set(), []

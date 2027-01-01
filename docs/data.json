@@ -17,11 +17,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.387,
+    "fetch_seconds": 1.238,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -41,11 +41,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.664,
+    "fetch_seconds": 1.961,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -65,11 +65,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.008,
+    "fetch_seconds": 2.065,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -89,11 +89,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.076,
+    "fetch_seconds": 2.005,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -113,11 +113,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.701,
+    "fetch_seconds": 2.328,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -137,11 +137,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "us.msi.com",
-    "fetch_seconds": 2.402,
+    "fetch_seconds": 2.286,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -158,9 +158,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+B850-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -177,9 +181,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.074,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+X870-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -196,9 +204,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.499,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+B850-BTF+WIFI+W.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -215,9 +227,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.499,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+B850-A+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -234,9 +250,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+B850-I+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -253,9 +273,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+X870-I+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -272,9 +296,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.499,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+B850M-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -294,11 +322,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.074,
+    "fetch_seconds": 2.007,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -318,11 +346,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.782,
+    "fetch_seconds": 2.225,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -342,11 +370,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.601,
+    "fetch_seconds": 1.651,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -364,11 +392,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 1.498,
+    "fetch_seconds": 2.406,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -386,11 +414,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.686,
+    "fetch_seconds": 1.22,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -408,11 +436,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.605,
+    "fetch_seconds": 1.141,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -430,11 +458,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.755,
+    "fetch_seconds": 1.091,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -452,11 +480,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.786,
+    "fetch_seconds": 1.154,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -474,11 +502,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.638,
+    "fetch_seconds": 1.136,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -495,9 +523,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.502,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+Z890-I+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -514,9 +546,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.502,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+MAXIMUS+Z890+HERO+BTF.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -533,9 +569,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+MAXIMUS+Z890+HERO.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -552,9 +592,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.502,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+Z890-A+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -571,9 +615,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.497,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+Z890-E+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -590,9 +638,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ProArt+Z890-CREATOR+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -612,11 +664,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.392,
+    "fetch_seconds": 1.745,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -636,11 +688,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.899,
+    "fetch_seconds": 2.026,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -660,11 +712,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.043,
+    "fetch_seconds": 1.906,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -681,9 +733,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+X870-A+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -700,9 +756,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+X870E-E+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -719,9 +779,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+CROSSHAIR+X870E+HERO.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -738,9 +802,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+CROSSHAIR+X870E+EXTREME.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -757,9 +825,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.449,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+Z790-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -779,11 +851,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.294,
+    "fetch_seconds": 2.332,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -800,9 +872,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_Z890+AYW+GAMING+WIFI+W.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -822,11 +898,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.751,
+    "fetch_seconds": 1.643,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -843,9 +919,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_PRIME+Z890M-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -862,9 +942,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.499,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+B860M-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -881,9 +965,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.5,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_TUF+GAMING+Z890-PLUS+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -900,9 +988,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.501,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+B860-I+GAMING+WIFI.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -922,11 +1014,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.13,
+    "fetch_seconds": 1.998,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -944,11 +1036,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.78,
+    "fetch_seconds": 1.354,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -966,11 +1058,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.837,
+    "fetch_seconds": 1.135,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -988,11 +1080,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.825,
+    "fetch_seconds": 1.224,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -1010,11 +1102,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.642,
+    "fetch_seconds": 1.117,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "GIGABYTE",
@@ -1032,11 +1124,11 @@
     ],
     "ok": true,
     "fetch_mode": "headful",
-    "fetch_seconds": 0.761,
+    "fetch_seconds": 1.184,
     "fetch_attempts": 3,
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1056,11 +1148,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.697,
+    "fetch_seconds": 1.668,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1080,11 +1172,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.055,
+    "fetch_seconds": 1.99,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1104,11 +1196,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.889,
+    "fetch_seconds": 2.271,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1128,11 +1220,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.854,
+    "fetch_seconds": 2.05,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1152,11 +1244,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.771,
+    "fetch_seconds": 1.829,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1176,11 +1268,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 2.031,
+    "fetch_seconds": 1.93,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "ASUS",
@@ -1197,9 +1289,13 @@
       }
     ],
     "ok": true,
-    "checked_at": "2027-01-01 15:46 CST",
+    "fetch_attempts": 1,
+    "fetch_seconds": 0.498,
+    "fetch_source": "cache/asus-debug/www.asus.com_global_ROG+STRIX+B550-F+GAMING+WIFI+II.json",
+    "fetch_mode": "api",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1219,11 +1315,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.445,
+    "fetch_seconds": 2.074,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1243,11 +1339,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "us.msi.com",
-    "fetch_seconds": 2.75,
+    "fetch_seconds": 2.357,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1267,11 +1363,11 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.616,
+    "fetch_seconds": 2.074,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   },
   {
     "vendor": "MSI",
@@ -1291,10 +1387,10 @@
     "error": null,
     "fetch_attempts": 1,
     "fetch_host": "www.msi.com",
-    "fetch_seconds": 1.674,
+    "fetch_seconds": 1.622,
     "fetch_mode": "headful",
-    "checked_at": "2027-01-01 15:46 CST",
+    "checked_at": "2027-01-01 16:08 CST",
     "stale": false,
-    "last_success_at": "2027-01-01 15:46 CST"
+    "last_success_at": "2027-01-01 16:08 CST"
   }
 ]

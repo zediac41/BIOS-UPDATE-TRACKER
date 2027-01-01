@@ -1,0 +1,54 @@
+name: Check ASUS scraper
+
+on:
+  pull_request:
+    paths:
+      - 'vendors/asus.py'
+      - 'tests/test_asus.py'
+      - 'tests/check_asus_live.py'
+      - '.github/workflows/asus-check.yml'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          sparse-checkout: |
+            vendors
+            tests
+            docs
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run regression tests
+        run: python -B -m unittest discover -s tests
+
+      - name: Benchmark all configured ASUS boards without publishing
+        run: python -B -u tests/check_asus_live.py
+
+      - name: Upload benchmark and source responses
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: asus-benchmark
+          path: cache/asus-debug
+          if-no-files-found: ignore
+          retention-days: 7

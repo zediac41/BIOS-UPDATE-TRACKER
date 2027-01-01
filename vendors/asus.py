@@ -84,7 +84,9 @@ def _save_debug_json(model: str, host: str, website: str, payload: Dict[str, Any
     dbg = Path("cache/asus-debug")
     dbg.mkdir(parents=True, exist_ok=True)
     name = f"{host}_{website}_{quote_plus(model)}.json"
-    (dbg / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    path = dbg / name
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return str(path)
 
 def _save_debug_html(model: str, html_text: str):
     if not os.getenv("ASUS_SAVE_HTML"):
@@ -92,7 +94,9 @@ def _save_debug_html(model: str, html_text: str):
     dbg = Path("cache/asus-debug")
     dbg.mkdir(parents=True, exist_ok=True)
     name = f"support_{quote_plus(model)}.html"
-    (dbg / name).write_text(html_text, encoding="utf-8")
+    path = dbg / name
+    path.write_text(html_text, encoding="utf-8")
+    return str(path)
 
 def _looks_like_bios_version(version_raw: str) -> bool:
     """
@@ -120,19 +124,47 @@ def _looks_blocked_html(html_text: str) -> bool:
         "verify you are human",
     ))
 
-def _call_api(model: str) -> Tuple[List[Dict[str, Any]], str]:
+def _http_session():
+    session = requests.Session()
+    session.headers.update({"User-Agent": _UA})
+    return session
+
+
+def _request_pacer():
+    interval = max(0.0, float(os.getenv("ASUS_REQUEST_INTERVAL_SECONDS", "0.5")))
+    next_allowed = 0.0
+
+    def wait():
+        nonlocal next_allowed
+        delay = next_allowed - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+        next_allowed = time.monotonic() + interval
+
+    return wait
+
+
+def _before_request(stats, wait_for_request):
+    if wait_for_request is not None:
+        wait_for_request()
+    if stats is not None:
+        stats["fetch_attempts"] = stats.get("fetch_attempts", 0) + 1
+
+
+def _call_api(model: str, session=None, stats=None, wait_for_request=None) -> Tuple[List[Dict[str, Any]], str]:
     """
     Try a few host/website combos. Return (items, used_url_for_card)
     """
     hosts = ["www.asus.com", "rog.asus.com"]
     websites = ["global", "us"]
-    session = requests.Session()
-    session.headers.update({
-        "User-Agent": _UA,
+    if session is None:
+        with _http_session() as shared:
+            return _call_api(model, session=shared, stats=stats, wait_for_request=wait_for_request)
+    headers = {
         "Accept": "application/json, text/plain, */*",
         "Referer": "https://www.asus.com/",
         "Origin": "https://www.asus.com",
-    })
+    }
 
     last_err = None
     for host in hosts:
@@ -140,13 +172,16 @@ def _call_api(model: str) -> Tuple[List[Dict[str, Any]], str]:
             url = f"https://{host}/support/api/product.asmx/GetPDBIOS"
             params = {"website": website, "model": model}
             try:
-                r = session.get(url, params=params, timeout=20)
+                _before_request(stats, wait_for_request)
+                r = session.get(url, params=params, headers=headers, timeout=20)
                 r.raise_for_status()
                 data = r.json()
-                _save_debug_json(model, host, website, data)
+                source = _save_debug_json(model, host, website, data)
 
                 items = _extract_versions_from_api(data)
                 if items:
+                    if stats is not None and source:
+                        stats["fetch_source"] = source
                     return items, _guess_support_url(model)
                 last_err = f"no items from {host} website={website}"
             except Exception as e:
@@ -154,7 +189,8 @@ def _call_api(model: str) -> Tuple[List[Dict[str, Any]], str]:
                 status_code = getattr(getattr(e, "response", None), "status_code", None)
                 if status_code == 403:
                     raise RuntimeError(last_err) from e
-            time.sleep(0.6)
+            if (host, website) != (hosts[-1], websites[-1]):
+                time.sleep(0.6)
     raise RuntimeError(last_err or "API calls failed")
 
 def _support_urls(model: str, override_url: str | None = None):
@@ -164,26 +200,32 @@ def _support_urls(model: str, override_url: str | None = None):
             seen.add(url)
             yield url
 
-def _call_support_page(model: str, override_url: str | None = None) -> Tuple[List[Dict[str, Any]], str]:
+def _call_support_page(model: str, override_url: str | None = None, *, session=None, stats=None,
+                       wait_for_request=None) -> Tuple[List[Dict[str, Any]], str]:
     """
     Fallback for when ASUS' product API is unavailable. The support pages include
     the BIOS list as visible page text, so parse that before the Firmware section.
     """
-    session = requests.Session()
-    session.headers.update({
-        "User-Agent": _UA,
+    if session is None:
+        with _http_session() as shared:
+            return _call_support_page(model, override_url, session=shared, stats=stats,
+                                      wait_for_request=wait_for_request)
+    headers = {
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9",
-    })
+    }
 
     last_err = None
     for url in _support_urls(model, override_url):
         try:
-            r = session.get(url, timeout=25)
+            _before_request(stats, wait_for_request)
+            r = session.get(url, headers=headers, timeout=25)
             r.raise_for_status()
-            _save_debug_html(model, r.text)
+            source = _save_debug_html(model, r.text)
             items = _extract_versions_from_support_html(r.text)
             if items:
+                if stats is not None and source:
+                    stats["fetch_source"] = source
                 return items, url
             if _looks_blocked_html(r.text):
                 last_err = f"blocked by ASUS support page on {url}"
@@ -241,6 +283,8 @@ def _call_support_page_browser(
     model: str,
     override_url: str | None = None,
     page=None,
+    stats=None,
+    wait_for_request=None,
 ) -> Tuple[List[Dict[str, Any]], str]:
     last_err = None
 
@@ -248,10 +292,13 @@ def _call_support_page_browser(
         nonlocal last_err
         for url in _support_urls(model, override_url):
             try:
+                _before_request(stats, wait_for_request)
                 html_text = _load_support_with_page(active_page, url)
-                _save_debug_html(model, html_text)
+                source = _save_debug_html(model, html_text)
                 items = _extract_versions_from_support_html(html_text)
                 if items:
+                    if stats is not None and source:
+                        stats["fetch_source"] = source
                     return items, url
                 if _looks_blocked_html(html_text):
                     last_err = f"blocked by ASUS support page in browser on {url}"
@@ -397,23 +444,7 @@ def latest_two(model: str, override_url: str | None = None):
         "ok": True/False, "error": <str-if-any>
       }
     """
-    try:
-        try:
-            items, human_url = _call_api(model)
-        except Exception as api_error:
-            try:
-                items, human_url = _call_support_page(model, override_url=override_url)
-            except Exception as page_error:
-                try:
-                    items, human_url = _call_support_page_browser(model, override_url=override_url)
-                except Exception as browser_error:
-                    raise RuntimeError(
-                        f"api failed: {api_error}; support page failed: {page_error}; "
-                        f"browser page failed: {browser_error}"
-                    ) from browser_error
-        return _success_result(model, override_url, human_url, items)
-    except Exception as e:
-        return _error_result(model, override_url, e)
+    return latest_many([{"model": model, "url": override_url}])[0]
 
 def latest_one(model: str, override_url: str | None = None):
     res = latest_two(model, override_url=override_url)
@@ -422,23 +453,35 @@ def latest_one(model: str, override_url: str | None = None):
     return res
 
 def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    if not items:
+        return []
     results: List[Dict[str, Any] | None] = [None] * len(items)
     browser_fallbacks: List[Tuple[int, str, str | None, Exception, Exception]] = []
+    metrics = [{"fetch_attempts": 0, "fetch_seconds": 0.0} for _ in items]
+    wait_for_request = _request_pacer()
 
-    for index, item in enumerate(items):
-        model = str(item.get("model") or "").strip()
-        override_url = item.get("url")
-        try:
-            api_items, human_url = _call_api(model)
-            results[index] = _success_result(model, override_url, human_url, api_items)
-            continue
-        except Exception as api_error:
+    with _http_session() as session:
+        for index, item in enumerate(items):
+            model = str(item.get("model") or "").strip()
+            override_url = item.get("url")
+            stats = metrics[index]
+            started = time.perf_counter()
             try:
-                page_items, human_url = _call_support_page(model, override_url=override_url)
-                results[index] = _success_result(model, override_url, human_url, page_items)
-                continue
-            except Exception as page_error:
-                browser_fallbacks.append((index, model, override_url, api_error, page_error))
+                api_items, human_url = _call_api(model, session=session, stats=stats,
+                                               wait_for_request=wait_for_request)
+                results[index] = _success_result(model, override_url, human_url, api_items)
+                stats["fetch_mode"] = "api"
+            except Exception as api_error:
+                try:
+                    page_items, human_url = _call_support_page(model, override_url=override_url,
+                                                              session=session, stats=stats,
+                                                              wait_for_request=wait_for_request)
+                    results[index] = _success_result(model, override_url, human_url, page_items)
+                    stats["fetch_mode"] = "http"
+                except Exception as page_error:
+                    browser_fallbacks.append((index, model, override_url, api_error, page_error))
+            finally:
+                stats["fetch_seconds"] += time.perf_counter() - started
 
     if browser_fallbacks:
         try:
@@ -446,13 +489,18 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                 browser, ctx, page = _new_browser_context(p)
                 try:
                     for index, model, override_url, api_error, page_error in browser_fallbacks:
+                        stats = metrics[index]
+                        started = time.perf_counter()
                         try:
                             browser_items, human_url = _call_support_page_browser(
                                 model,
                                 override_url=override_url,
                                 page=page,
+                                stats=stats,
+                                wait_for_request=wait_for_request,
                             )
                             results[index] = _success_result(model, override_url, human_url, browser_items)
+                            stats["fetch_mode"] = "browser"
                         except Exception as browser_error:
                             results[index] = _error_result(
                                 model,
@@ -460,17 +508,32 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                                 f"api failed: {api_error}; support page failed: {page_error}; "
                                 f"browser page failed: {browser_error}",
                             )
+                        finally:
+                            stats["fetch_seconds"] += time.perf_counter() - started
                 finally:
-                    ctx.close()
-                    browser.close()
+                    try:
+                        ctx.close()
+                    finally:
+                        browser.close()
         except Exception as setup_error:
             for index, model, override_url, api_error, page_error in browser_fallbacks:
-                results[index] = _error_result(
-                    model,
-                    override_url,
-                    f"api failed: {api_error}; support page failed: {page_error}; "
-                    f"browser setup failed: {setup_error}",
-                )
+                if results[index] is None:
+                    results[index] = _error_result(
+                        model,
+                        override_url,
+                        f"api failed: {api_error}; support page failed: {page_error}; "
+                        f"browser setup failed: {setup_error}",
+                    )
+
+    for result, stats in zip(results, metrics):
+        if result is None:
+            continue
+        stats["fetch_seconds"] = round(stats["fetch_seconds"], 3)
+        stats.setdefault("fetch_mode", "failed")
+        result.update(stats)
+        print(f"[asus] {result['model']}: {'ok' if result.get('ok') else 'failed'}; "
+              f"{result['fetch_seconds']:.3f}s; {result['fetch_mode']}; "
+              f"{result['fetch_attempts']} attempts", file=sys.stderr, flush=True)
 
     return [result for result in results if result is not None]
 

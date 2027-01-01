@@ -23,6 +23,8 @@ jobs:
       contents: write
     env:
       PYTHONUNBUFFERED: "1"
+      ASUS_SAVE_JSON: "1"
+      ASUS_SAVE_HTML: "1"
       GIGABYTE_BATCH_TRY_HEADLESS: "1"
       GIGABYTE_PROFILE_DIR: /tmp/gigabyte-profile
       GIGABYTE_SAVE_HTML: "1"
@@ -58,6 +60,16 @@ jobs:
           xvfb-run -a python bios_tracker.py
 
           touch docs/.nojekyll
+
+      - name: Upload ASUS debug sources
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: asus-debug-sources
+          path: cache/asus-debug
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Upload Gigabyte debug pages
         if: always()

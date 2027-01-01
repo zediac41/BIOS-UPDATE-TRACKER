@@ -187,14 +187,30 @@ def _load_once(page, u: str):
         except PlaywrightTimeoutError:
             pass
 
-def _fetch_html_with_page(page, url: str, stats=None) -> str:
+def _request_pacer():
+    interval = max(0.0, float(os.getenv("MSI_REQUEST_INTERVAL_SECONDS", "2")))
+    next_allowed = 0.0
+
+    def wait():
+        nonlocal next_allowed
+        delay = next_allowed - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+        next_allowed = time.monotonic() + interval
+
+    return wait
+
+
+def _fetch_html_with_page(page, url: str, stats=None, wait_for_request=None) -> str:
     url_https = _force_https(url)
     candidates = [
         _ensure_bios_anchor(_with_host(url_https, host))
         for host in _host_candidates(url_https)
     ]
     errors = []
-    for cand in candidates:
+    for index, cand in enumerate(candidates):
+        if wait_for_request is not None:
+            wait_for_request()
         if stats is not None:
             stats["fetch_attempts"] = stats.get("fetch_attempts", 0) + 1
         try:
@@ -216,6 +232,10 @@ def _fetch_html_with_page(page, url: str, stats=None) -> str:
                 _save_debug_html(f"{slug}--{urlparse(cand).netloc}", page.content())
             except Exception:
                 pass
+            if index + 1 < len(candidates) and any(code in str(exc) for code in ("http:403", "http:429")):
+                print("[msi] Support request denied or rate limited; cooling down before alternate host",
+                      file=sys.stderr, flush=True)
+                time.sleep(10)
             continue
     raise RuntimeError("msi:fetch-failed; " + "; ".join(errors))
 
@@ -225,7 +245,7 @@ def _fetch_html(url: str, timeout_ms: int = 50000, stats=None) -> str:
         page = ctx.new_page()
         page.set_default_timeout(timeout_ms)
         try:
-            return _fetch_html_with_page(page, url, stats=stats)
+            return _fetch_html_with_page(page, url, stats=stats, wait_for_request=_request_pacer())
         finally:
             ctx.close()
             browser.close()
@@ -420,6 +440,7 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
     with sync_playwright() as p:
         browser, ctx = _new_context(p, _headful_enabled())
+        wait_for_request = _request_pacer()
         try:
             for item in items:
                 model_name = str(item.get("model") or "").strip()
@@ -442,7 +463,7 @@ def latest_many(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                 try:
                     page = ctx.new_page()
                     page.set_default_timeout(50000)
-                    html_text = _fetch_html_with_page(page, final_url, stats=stats)
+                    html_text = _fetch_html_with_page(page, final_url, stats=stats, wait_for_request=wait_for_request)
                     result = _result_from_html(model_name, final_url, html_text)
                 except Exception as e:
                     result = {

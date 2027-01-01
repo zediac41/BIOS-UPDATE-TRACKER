@@ -72,6 +72,28 @@ class MsiParsingTests(unittest.TestCase):
 
 
 class MsiFetchingTests(unittest.TestCase):
+    def setUp(self):
+        sleep = patch.object(msi.time, 'sleep')
+        self.sleep = sleep.start()
+        self.addCleanup(sleep.stop)
+
+    def test_pacer_spaces_requests_without_delaying_the_first_request(self):
+        with patch.dict('os.environ', {'MSI_REQUEST_INTERVAL_SECONDS': '2'}), \
+                patch.object(msi.time, 'monotonic', side_effect=[100.0, 100.0, 100.5, 102.0]):
+            wait = msi._request_pacer()
+            wait()
+            self.sleep.assert_not_called()
+            wait()
+        self.sleep.assert_called_once_with(1.5)
+
+    def test_pacer_does_not_add_a_wait_after_a_slow_request(self):
+        with patch.dict('os.environ', {'MSI_REQUEST_INTERVAL_SECONDS': '2'}), \
+                patch.object(msi.time, 'monotonic', side_effect=[100.0, 100.0, 105.0, 105.0]):
+            wait = msi._request_pacer()
+            wait()
+            wait()
+        self.sleep.assert_not_called()
+
     def test_denied_pages_are_rejected_and_get_an_explicit_error(self):
         self.assertTrue(msi._is_unusable_page(DENIED))
         with patch.object(msi, "_save_debug_html"):
@@ -191,6 +213,24 @@ class MsiFetchingTests(unittest.TestCase):
                 patch.object(msi, '_save_debug_html'):
             self.assertEqual(msi._fetch_html_with_page(page, URL, stats=stats), DESKTOP)
         self.assertEqual(stats, {'fetch_attempts': 2, 'fetch_host': 'us.msi.com'})
+        self.sleep.assert_called_once_with(10)
+
+    def test_pacing_callback_runs_for_each_host_including_fallback(self):
+        page, wait = MagicMock(), MagicMock()
+        page.content.return_value = DESKTOP
+        with patch.object(msi, '_load_once', side_effect=[RuntimeError('http:429'), None]), \
+                patch.object(msi, '_save_debug_html'):
+            msi._fetch_html_with_page(page, URL, wait_for_request=wait)
+        self.assertEqual(wait.call_count, 2)
+        self.sleep.assert_called_once_with(10)
+
+    def test_missing_page_does_not_trigger_rate_limit_cooldown(self):
+        page = MagicMock()
+        page.content.return_value = DESKTOP
+        with patch.object(msi, '_load_once', side_effect=[RuntimeError('http:404'), None]), \
+                patch.object(msi, '_save_debug_html'):
+            msi._fetch_html_with_page(page, URL)
+        self.sleep.assert_not_called()
 
     def test_latest_two_returns_failed_result_when_both_hosts_fail(self):
         with patch.object(msi, "_fetch_html", side_effect=RuntimeError("msi:fetch-failed; http:403")):
